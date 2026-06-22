@@ -1,0 +1,15 @@
+# Ficheiros temporários e sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Scripts de scraping (não necessários no website)
+scrape_competitors.ps1
+scrape_competitors.py
+mirante_scrape.json
+
+# Ficheiro de vídeo grande (pode ser servido externamente)
+# Video Project_Art em pau.mp4
+
+# ZIP de frames
+frames.zip

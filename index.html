@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Art'em Pau — Atelier da Madeira | Marcenaria de Luxo</title>
+  <meta name="description" content="Atelier de marcenaria de alta qualidade em Lisboa. Mobiliário por medida, restauro e design de interiores em madeira. Peças únicas com alma artesanal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="is-loading">
+  <!-- LOADING SCREEN -->
+  <div id="loader" class="loader">
+    <div class="loader__inner">
+      <div class="loader__logo">AP</div>
+      <div class="loader__text">Art'em Pau</div>
+      <div class="loader__status">A preparar oficina...</div>
+      <div class="loader__bar"><div class="loader__progress" id="loadProgress"></div></div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <img src="logo.png" alt="Logo Art'em Pau" class="nav__logo-img" />
+        <span class="nav__logo-text">Art'em Pau</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#processo">Processo</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#atelier">Sobre</a></li>
+        <li><a href="#contacto" class="btn btn--primary">Contacto</a></li>
+      </ul>
+      <button class="nav__burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="navMobile">
+      <a href="#servicos">Serviços</a>
+      <a href="#processo">Processo</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#atelier">Sobre</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION WITH CANVAS SCRUBBING -->
+  <div class="hero-scroll-wrapper">
+    <section class="hero hero--canvas" id="hero">
+      <!-- Desktop Canvas for frame-perfect scrubbing -->
+      <canvas id="heroCanvas" class="hero__canvas" width="1280" height="720"></canvas>
+      
+      <!-- Mobile Fallback (hidden by CSS on desktop) -->
+      <video class="hero__video-fallback" autoplay muted loop playsinline aria-hidden="true">
+        <source src="Video Project_Art em pau.mp4" type="video/mp4" />
+      </video>
+      
+      <div class="hero__overlay"></div>
+      <div class="hero__mask"></div>
+      <div class="hero__content">
+        <span class="section-eyebrow reveal">Atelier da Madeira · Desde 2013</span>
+        <h1 class="hero__headline reveal">
+          Feito à <em>mão.</em><br/>
+          Feito para durar.
+        </h1>
+        <p class="hero__body reveal">
+          Cada peça nasce de uma conversa. Termina numa obra com a nossa assinatura — construída à mão, com o tempo que merece.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#projetos" class="btn btn--outline-white">Ver Projetos</a>
+        </div>
+      </div>
+
+    </section>
+  </div>
+
+
+  <div class="projects-marquee-wrap">
+    <div class="projects-marquee">
+      <span>Carpintaria · Cozinhas · Roupeiros · Marcenaria · Escadas · Mobiliário · Casas de Banho · Restauro · Soalhos · Portadas · Armários · Escritórios ·&nbsp;</span>
+      <span>Carpintaria · Cozinhas · Roupeiros · Marcenaria · Escadas · Mobiliário · Casas de Banho · Restauro · Soalhos · Portadas · Armários · Escritórios ·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="servicos">
+    <div class="services__header">
+      <span class="section-eyebrow reveal">O nosso ofício</span>
+      <h2 class="section-headline reveal">Da conversa à<br/><em>peça final</em></h2>
+    </div>
+    <div class="services__grid">
+      <!-- 01: COZINHAS -->
+      <div class="service-card reveal">
+        <div class="service-card__image-wrap">
+          <img src="cozinha_card.jpg" alt="Cozinhas por medida" class="service-card__image" />
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">01 —</span>
+          <h3 class="service-card__title">Cozinhas</h3>
+          <p class="service-card__text">Cozinhas pensadas ao milímetro para o seu espaço. Do primeiro esboço à instalação — cada detalhe tem a nossa assinatura.</p>
+          <a href="#contacto" class="btn btn--white">Saber mais →</a>
+        </div>
+      </div>
+
+      <!-- 02: ROUPEIROS -->
+      <div class="service-card reveal">
+        <div class="service-card__image-wrap">
+          <img src="roupeiro_card_v2.jpg" alt="Roupeiros e armários" class="service-card__image" />
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">02 —</span>
+          <h3 class="service-card__title">Roupeiros</h3>
+          <p class="service-card__text">Arrumação que desaparece na parede e organiza a vida. Interior pensado, exterior com carácter.</p>
+          <a href="#contacto" class="btn btn--white">Saber mais →</a>
+        </div>
+      </div>
+
+      <!-- 03: MOBILIÁRIO -->
+      <div class="service-card reveal">
+        <div class="service-card__image-wrap">
+          <img src="mobiliario_card.jpg" alt="Mobiliário por medida" class="service-card__image" />
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">03 —</span>
+          <h3 class="service-card__title">Mobiliário</h3>
+          <p class="service-card__text">Mesas, estantes, camas, aparadores. Nenhuma peça igual à outra. Cada uma feita para quem a encomendou.</p>
+          <a href="#contacto" class="btn btn--white">Saber mais →</a>
+        </div>
+      </div>
+
+      <!-- 04: CARPINTARIA -->
+      <div class="service-card reveal">
+        <div class="service-card__image-wrap">
+          <img src="carpintaria_card.jpg" alt="Carpintaria de luxo" class="service-card__image" />
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">04 —</span>
+          <h3 class="service-card__title">Carpintaria</h3>
+          <p class="service-card__text">Soluções em madeira para toda a casa. Portas, portadas, rodapés e acabamentos de excelência.</p>
+          <a href="#contacto" class="btn btn--white">Saber mais →</a>
+        </div>
+      </div>
+
+      <!-- 05: MARCENARIA -->
+      <div class="service-card reveal">
+        <div class="service-card__image-wrap">
+          <img src="marcenaria_card.jpg" alt="Marcenaria artesanal" class="service-card__image" />
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">05 —</span>
+          <h3 class="service-card__title">Marcenaria</h3>
+          <p class="service-card__text">A arte de trabalhar madeiras nobres. Peças com pormenores que só as mãos de um mestre conseguem criar.</p>
+          <a href="#contacto" class="btn btn--white">Saber mais →</a>
+        </div>
+      </div>
+
+      <!-- 06: RESTAURO -->
+      <div class="service-card reveal">
+        <div class="service-card__image-wrap">
+          <img src="restauro_card.jpg" alt="Restauro de mobiliário" class="service-card__image" />
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">06 —</span>
+          <h3 class="service-card__title">Restauro</h3>
+          <p class="service-card__text">Devolvemos vida a móveis com história. Com respeito pela peça original e pelas mãos que a fizeram.</p>
+          <a href="#contacto" class="btn btn--white">Saber mais →</a>
+        </div>
+      </div>
+
+      <!-- 07: ESCADAS -->
+      <div class="service-card reveal">
+        <div class="service-card__image-wrap">
+          <img src="escada_card.jpg" alt="Escadas por medida" class="service-card__image" />
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">07 —</span>
+          <h3 class="service-card__title">Escadas</h3>
+          <p class="service-card__text">Escadas que são esculturas. Estruturas sólidas, degraus perfeitos e corrimãos feitos com rigor.</p>
+          <a href="#contacto" class="btn btn--white">Saber mais →</a>
+        </div>
+      </div>
+
+      <!-- 08: CASAS DE BANHO -->
+      <div class="service-card reveal">
+        <div class="service-card__image-wrap">
+          <img src="wc_card.jpg" alt="Mobiliário de casa de banho" class="service-card__image" />
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">08 —</span>
+          <h3 class="service-card__title">Casas de Banho</h3>
+          <p class="service-card__text">Mobiliário resistente à humidade, sem abdicar da estética e do conforto da madeira nobre.</p>
+          <a href="#contacto" class="btn btn--white">Saber mais →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="processo">
+    <div class="process__header">
+      <span class="section-eyebrow reveal">Como trabalhamos</span>
+      <h2 class="section-headline reveal">Do esboço<br/>à <em>entrega</em></h2>
+    </div>
+    <div class="process__steps">
+      <div class="process-step reveal">
+        <div class="process-step__top">
+          <svg class="process-step__icon" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4c0-1.1.9-2 2-2h8a2 2 0 0 1 2 2z"></path>
+            <path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"></path>
+          </svg>
+          <span class="process-step__num">01</span>
+        </div>
+        <div class="process-step__body">
+          <h3 class="process-step__title">A Conversa</h3>
+          <p class="process-step__text">Ouvimos a sua ideia. Visitamos o espaço se for preciso. Não há pressa — queremos perceber bem antes de começar.</p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-step__top">
+          <svg class="process-step__icon" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/>
+            <path d="m14.5 12.5 2-2"/>
+            <path d="m11.5 9.5 2-2"/>
+            <path d="m8.5 6.5 2-2"/>
+            <path d="m17.5 15.5 2-2"/>
+          </svg>
+          <span class="process-step__num">02</span>
+        </div>
+        <div class="process-step__body">
+          <h3 class="process-step__title">O Projeto</h3>
+          <p class="process-step__text">Apresentamos o projeto com detalhe e um orçamento claro. Sem letras pequenas, sem surpresas no final.</p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-step__top">
+          <svg class="process-step__icon" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+          <span class="process-step__num">03</span>
+        </div>
+        <div class="process-step__body">
+          <h3 class="process-step__title">A Construção</h3>
+          <p class="process-step__text">A peça nasce no nosso atelier. À mão, com controlo em cada etapa. Pode acompanhar o processo se quiser.</p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-step__top">
+          <svg class="process-step__icon" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+          </svg>
+          <span class="process-step__num">04</span>
+        </div>
+        <div class="process-step__body">
+          <h3 class="process-step__title">A Entrega</h3>
+          <p class="process-step__text">Transportamos, instalamos e só saímos quando estiver satisfeito. A nossa palavra não termina na fatura.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio" id="projetos">
+    <div class="portfolio__header">
+      <span class="section-eyebrow reveal">O nosso trabalho</span>
+      <h2 class="section-headline reveal">Peças que<br/><em>contam histórias</em></h2>
+    </div>
+
+    <div class="portfolio__carousel-wrapper">
+      <button class="portfolio__arrow portfolio__arrow--prev" id="portfolioPrev" aria-label="Anterior">❮</button>
+
+      <div class="portfolio__viewport" id="portfolioViewport">
+        <div class="portfolio__track" id="portfolioTrack">
+          
+          <!-- PÁGINA 1 -->
+          <div class="portfolio__slide">
+            <div class="portfolio__grid">
+              <div class="portfolio-item portfolio-item--tall reveal">
+                <img src="escadas.jpg" alt="Escadas em Pinho" class="portfolio-item__image" />
+                <div class="portfolio-item__overlay">
+                  <h4>Escadas em Pinho</h4>
+                  <p>Escadaria com Iluminação</p>
+                </div>
+              </div>
+              <div class="portfolio-item reveal">
+                <img src="wc.jpg" alt="Móvel de Casa de Banho" class="portfolio-item__image" />
+                <div class="portfolio-item__overlay">
+                  <h4>Móvel de WC</h4>
+                  <p>Design Moderno e Elegante</p>
+                </div>
+              </div>
+              <div class="portfolio-item reveal">
+                <img src="secretaria.jpg" alt="Armário Ripado" class="portfolio-item__image" />
+                <div class="portfolio-item__overlay">
+                  <h4>Armário Ripado</h4>
+                  <p>Arrumação Oculta e Otimizada</p>
+                </div>
+              </div>
+              <div class="portfolio-item portfolio-item--wide reveal">
+                <img src="cozinha.jpg" alt="Cozinha Moderna com Ilha" class="portfolio-item__image" />
+                <div class="portfolio-item__overlay">
+                  <h4>Cozinha com Ilha</h4>
+                  <p>Design Integrado e Moderno</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PÁGINA 2 -->
+          <div class="portfolio__slide">
+            <div class="portfolio__grid">
+              <div class="portfolio-item portfolio-item--tall">
+                <img src="escadas2.jpg" alt="Escadas com Guarda-Corpos Ripado" class="portfolio-item__image" />
+                <div class="portfolio-item__overlay">
+                  <h4>Escadas em Pinho</h4>
+                  <p>Guarda-Corpos Ripado</p>
+                </div>
+              </div>
+              <div class="portfolio-item">
+                <img src="mesa.jpg" alt="Mesa em Carvalho" class="portfolio-item__image" />
+                <div class="portfolio-item__overlay">
+                  <h4>Mesa em Carvalho</h4>
+                  <p>Detalhe e Encaixes</p>
+                </div>
+              </div>
+              <div class="portfolio-item">
+                <img src="portas.jpg" alt="Portas Interiores Estilo Celeiro" class="portfolio-item__image" />
+                <div class="portfolio-item__overlay">
+                  <h4>Portas Deslizantes</h4>
+                  <p>Estilo Celeiro</p>
+                </div>
+              </div>
+              <div class="portfolio-item portfolio-item--wide">
+                <img src="cozinha2.jpg" alt="Cozinha com Ilha em Tom Branco" class="portfolio-item__image" />
+                <div class="portfolio-item__overlay">
+                  <h4>Cozinha com Ilha</h4>
+                  <p>Acabamento Branco Brilho</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PÁGINA 3 -->
+          <div class="portfolio__slide">
+            <div class="portfolio__grid">
+              <div class="portfolio-item portfolio-item--tall">
+                <img src="escadas3.jpg" alt="Escadas em Madeira Clara" class="portfolio-item__image" />
+                <div class="portfolio-item__overlay">
+                  <h4>Escadas em Madeira</h4>
+                  <p>Design Minimalista</p>
+                </div>
+              </div>
+              <div class="portfolio-item">
+                <img src="estante.jpg" alt="Estante por Medida" class="portfolio-item__image" />
+                <div class="portfolio-item__overlay">
+                  <h4>Estante à Medida</h4>
+                  <p>Organização e Estética</p>
+                </div>
+              </div>
+              <div class="portfolio-item">
+                <img src="wc2.jpg" alt="Móvel de Casa de Banho Suspenso" class="portfolio-item__image" />
+                <div class="portfolio-item__overlay">
+                  <h4>Móvel de WC</h4>
+                  <p>Madeira e Design Suspenso</p>
+                </div>
+              </div>
+              <div class="portfolio-item portfolio-item--wide">
+                <img src="cozinha3.jpg" alt="Cozinha por Medida Moderna" class="portfolio-item__image" />
+                <div class="portfolio-item__overlay">
+                  <h4>Cozinha por Medida</h4>
+                  <p>Funcionalidade e Luxo</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <button class="portfolio__arrow portfolio__arrow--next" id="portfolioNext" aria-label="Seguinte">❯</button>
+    </div>
+
+    <!-- PONTOS (PAGINAÇÃO) -->
+    <div class="portfolio__dots" id="portfolioDots"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="atelier">
+    <div class="about__image-col reveal-left">
+      <img src="atelier.jpg" alt="O atelier Art'em Pau" class="about__image" />
+    </div>
+    <div class="about__text-col">
+      <span class="section-eyebrow reveal">Quem somos</span>
+      <h2 class="section-headline reveal">Tradição com<br/><em>alma.</em></h2>
+      <p class="about__body reveal">
+        A Art'em Pau nasceu em 2013 das mãos de Fernando Costa — filho de carpinteiro, com mais de 40 anos de ofício acumulado. Não há linhas de produção. Há família, tempo e dedicação.
+      </p>
+      <p class="about__body reveal">
+        Trabalhamos lado a lado com cada cliente — do primeiro esboço à entrega. Cada projeto começa com uma conversa e termina numa peça com a nossa assinatura.
+      </p>
+      <div class="about__qualities reveal">
+        <div class="quality">
+          <span class="quality__icon">✦</span>
+          <span>Madeiras selecionadas com respeito pela origem</span>
+        </div>
+        <div class="quality">
+          <span class="quality__icon">✦</span>
+          <span>Projeto detalhado incluído em todos os orçamentos</span>
+        </div>
+        <div class="quality">
+          <span class="quality__icon">✦</span>
+          <span>Atelier próprio em Portugal</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <span class="section-eyebrow reveal">O que dizem de nós</span>
+    <h2 class="section-headline reveal">Clientes que<br/><em>voltam sempre</em></h2>
+
+    <div class="testimonials__carousel-wrapper">
+      <div class="testimonials__viewport" id="testimonialsViewport">
+        <div class="testimonials__track" id="testimonialsTrack">
+          
+          <!-- PÁGINA 1 -->
+          <div class="testimonials__slide">
+            <div class="testimonials__grid">
+              <div class="testimonial reveal">
+                <p class="testimonial__quote">"A nossa mesa em carvalho ficou tal e qual imaginávamos. O cuidado que o Fernando tem com cada detalhe faz toda a diferença. Já recomendei a vários amigos."</p>
+                <div class="testimonial__author">
+                  <div class="testimonial__avatar"></div>
+                  <div>
+                    <strong>Margarida Ferreira</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial reveal">
+                <p class="testimonial__quote">"O restauro que o Fernando fez no nosso aparador de família foi inacreditável. O resultado ficou impecável, ele conseguiu dar vida nova à peça mantendo a sua essência."</p>
+                <div class="testimonial__author">
+                  <div class="testimonial__avatar"></div>
+                  <div>
+                    <strong>António Melo</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial reveal">
+                <p class="testimonial__quote">"Fizemos a cozinha toda à medida e o processo foi muito tranquilo. O talento do Fernando para a madeira nota-se em cada milímetro do trabalho final."</p>
+                <div class="testimonial__author">
+                  <div class="testimonial__avatar"></div>
+                  <div>
+                    <strong>Sofia &amp; Rui Tavares</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PÁGINA 2 -->
+          <div class="testimonials__slide">
+            <div class="testimonials__grid">
+              <div class="testimonial reveal">
+                <p class="testimonial__quote">"O Fernando construiu-nos um roupeiro e a arrumação da casa mudou por completo. Percebe-se o rigor gigante e a dedicação honesta que ele entrega no que faz."</p>
+                <div class="testimonial__author">
+                  <div class="testimonial__avatar"></div>
+                  <div>
+                    <strong>Inês Silva</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial reveal">
+                <p class="testimonial__quote">"Pedimos uns móveis para a casa de banho e a qualidade é fantástica. É muito raro encontrar hoje em dia um trabalho tão impecável e tão voltado para o perfecionismo."</p>
+                <div class="testimonial__author">
+                  <div class="testimonial__avatar"></div>
+                  <div>
+                    <strong>Pedro Machado</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial reveal">
+                <p class="testimonial__quote">"A estante da sala era um desafio grande porque a parede era bastante irregular, mas o Fernando resolveu o problema com um talento natural impressionante. Encaixa na perfeição."</p>
+                <div class="testimonial__author">
+                  <div class="testimonial__avatar"></div>
+                  <div>
+                    <strong>Teresa &amp; João Marques</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- PONTOS (PAGINAÇÃO) -->
+    <div class="portfolio__dots reveal" id="testimonialsDots"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contacto">
+    <div class="contact__left">
+      <span class="section-eyebrow reveal">Vamos conversar</span>
+      <h2 class="section-headline reveal">Traga a ideia.<br/><em>Nós tratamos do resto.</em></h2>
+      <div class="contact__details-wrap reveal">
+        <div class="contact__info">
+          <div class="contact__info-item">
+            <span class="contact__info-label">Atelier</span>
+            <span>R. Clube de Campismo do<br/>Concelho de Almada 12B</span>
+          </div>
+          <div class="contact__info-item">
+            <span class="contact__info-label">Horário</span>
+            <span>Seg–Sex · 9h–18h<br/>Sábado · 9h–13h</span>
+          </div>
+          <div class="contact__info-item">
+            <span class="contact__info-label">Telefone</span>
+            <a href="tel:+351961355881">+351 961 355 881</a>
+          </div>
+          <div class="contact__info-item">
+            <span class="contact__info-label">Email</span>
+            <a href="mailto:artempau@sapo.pt">artempau@sapo.pt</a>
+          </div>
+        </div>
+        <div class="contact__map-wrapper">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3115.34790060965!2d-9.16016108465565!3d38.67507837960627!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd19355b208eeb87%3A0xac33ffa4adf586e5!2sArt&#39;em%20Pau%20-%20Atelier%20da%20Madeira%2C%20Lda.!5e0!3m2!1spt-PT!2spt!4v1703080000000!5m2!1spt-PT!2spt" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a href="https://www.google.com/maps/place/Art'em+Pau+-+Atelier+da+Madeira,+Lda./@38.6719278,-9.1727718,14.25z/data=!4m6!3m5!1s0xd19355b208eeb87:0xac33ffa4adf586e5!8m2!3d38.6750784!4d-9.1579724!16s%2Fg%2F11k4xdxwwn?entry=ttu&g_ep=EgoyMDI2MDQwNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="contact__map-overlay">
+            <span class="contact__map-btn">Ver Mapa ↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="contact__right reveal">
+      <form class="contact__form" id="contactForm" action="https://formsubmit.co/artempau@sapo.pt" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="O seu nome" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="email@exemplo.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="phone">Telefone</label>
+          <input type="tel" id="phone" name="phone" placeholder="+351 9XX XXX XXX" required />
+        </div>
+        <div class="form-group">
+          <label for="service">Tipo de projeto</label>
+          <select id="service" name="service">
+            <option value="">Selecione …</option>
+            <option>Cozinha por medida</option>
+            <option>Mobiliário por medida</option>
+            <option>Roupeiro ou armário</option>
+            <option>Restauro de peças</option>
+            <option>Soalho ou revestimento</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="4" placeholder="Descreva o seu projecto..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+          <span class="btn__label">Enviar pedido</span>
+          <span class="btn__arrow">→</span>
+        </button>
+        <p class="form__note">Respondemos sempre. Normalmente no mesmo dia.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <img src="logo.png" alt="Logo Art'em Pau" class="nav__logo-img" />
+        <p>Atelier da Madeira<br/>Almada, Portugal</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#servicos">Serviços</a>
+        <a href="#processo">Processo</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#atelier">Sobre</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="footer__social">
+        <a href="https://www.facebook.com/ArtemPauAtelierDaMadeira" target="_blank" aria-label="Facebook">
+          <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/art_em_pau" target="_blank" aria-label="Instagram">
+          <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2025 Art'em Pau · Todos os direitos reservados</span>
+      <span>Web Design · Antigravity</span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de imagens">
+    <button class="lightbox__close" aria-label="Fechar">&times;</button>
+    <button class="lightbox__prev" aria-label="Anterior">&#10094;</button>
+    <div class="lightbox__content">
+      <img src="" alt="" id="lightboxImg" />
+      <div class="lightbox__caption" id="lightboxCaption"></div>
+    </div>
+    <button class="lightbox__next" aria-label="Seguinte">&#10095;</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
