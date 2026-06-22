@@ -358,13 +358,12 @@ ul {
   width: auto;
   object-fit: contain;
   border-radius: 3px;
-  /* Harmonize logo with the site's warm palette to remove the sharp purple/green */
-  filter: grayscale(100%) sepia(50%) hue-rotate(345deg) contrast(1.2) brightness(0.9);
-  transition: filter 0.3s ease;
+  transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
 .nav__logo:hover .nav__logo-img {
-  filter: grayscale(80%) sepia(40%) hue-rotate(345deg) contrast(1.2);
+  opacity: 0.85;
+  transform: scale(1.05);
 }
 
 .nav__logo-text {
